@@ -1,7 +1,5 @@
 # Operational_Ai_Agent
 
-# Operational AI Agent
-
 AI-powered assistant designed to support project management and operational workflows through contextual reasoning and knowledge retrieval.
 
 The agent acts as an AI copilot that helps organize information, answer questions, assist with documentation, and provide recommendations to improve efficiency and decision-making.
